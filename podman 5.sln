@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "podman 5", "podman 5\podman 5.csproj", "{DB3DC1B0-1A7B-4F24-BB4E-13267718077B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DB3DC1B0-1A7B-4F24-BB4E-13267718077B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB3DC1B0-1A7B-4F24-BB4E-13267718077B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB3DC1B0-1A7B-4F24-BB4E-13267718077B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB3DC1B0-1A7B-4F24-BB4E-13267718077B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BDA35E2B-2907-41AC-B7CA-7FE59BF3E0B7}
+	EndGlobalSection
+EndGlobal
